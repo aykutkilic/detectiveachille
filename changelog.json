@@ -1,0 +1,55 @@
+{
+  "app": "Detective Achille",
+  "upTo": "02b4c13be7831289247931ca697fa199938768d6",
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "at": "2026-12-11T08:32:47.111Z",
+      "commit": "02b4c13be7831289247931ca697fa199938768d6",
+      "features": [
+        "An About screen shows the app version and what is new.",
+        "The app tells you when a newer version is available and updates with one tap."
+      ],
+      "changes": [],
+      "improvements": [],
+      "fixes": []
+    },
+    {
+      "date": "2026-10-24",
+      "at": "2026-10-24T14:55:53.000Z",
+      "commit": "321d8efc3ff11046f3fb4dc0fd774b912674cd89",
+      "features": [
+        "Detective Achille is now an investigation game: a client tells the case in M. Verbeke's office, you visit 3D places, examine marks, question people and solve the case by filling in the detective's deduction pages.",
+        "Suspects are questioned through chosen questions or topics, and they answer as animated talking portraits with recorded voices.",
+        "Narration and a soundtrack, with a settings mixer and listen buttons for letters, testimony and the final reveal.",
+        "Every case is a different crime, such as shooting, drowning, theft, stabbing, a blow, strangling or fumes, and the final reveal is staged to match.",
+        "Films play out the story with people walking, talking, blinking and looking at each other as their mouths move with the voice.",
+        "A pause function with film controls to replay, go back a shot or skip ahead.",
+        "A new case, \"First Night at the Coronet\", and translations into Turkish, French and Spanish.",
+        "Drag and drop people on the board or plan, plus a Start over option."
+      ],
+      "changes": [
+        "Rooms are now joined by doors, and people walk through them, with a front door in the office.",
+        "Marks are smaller and see-through, growing and clearing when pointed at.",
+        "Furniture no longer blocks rooms or doors, and seats are drawn up and turned to face their tables.",
+        "The paper now has a dark theme.",
+        "Interviews, verdict and saves follow the new investigation rules."
+      ],
+      "improvements": [
+        "The game is comfortable on phones, with a compact toolbar, a sideways layout and installation as an app.",
+        "Rooms and people look richer, with portrait avatars, dressed figures, detailed furniture, wallpaper, curtains and paintings.",
+        "Scenes are lit by candlelight with warm lights and soft shadows instead of glare.",
+        "Room labels and casebook text are bolder and easier to read.",
+        "A loading screen now shows while the game starts and while the 3D view is getting ready.",
+        "Seated people keep their faces to the room and their eyes on their work.",
+        "Films pick a clear camera side so everyone stays in frame."
+      ],
+      "fixes": [
+        "Desks in M. Verbeke's office and Tor House's study are squared up with their chairs.",
+        "Rooms are no longer cut in two by furniture.",
+        "Films stop when you leave a case.",
+        "The explore view no longer re-stages a place while a film is playing."
+      ]
+    }
+  ]
+}
