@@ -1,7 +1,29 @@
 {
   "app": "Detective Achille",
-  "upTo": "02b4c13be7831289247931ca697fa199938768d6",
+  "upTo": "f4ced06ca3ce6a3f1d4c70a244468d9d81ccc7e8",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "at": "2026-12-12T09:42:37.000Z",
+      "commit": "f4ced06ca3ce6a3f1d4c70a244468d9d81ccc7e8",
+      "features": [
+        "You can inspect clues and question witnesses even when your browser cannot display the 3D room."
+      ],
+      "changes": [
+        "On phones, the notebook fills the room view and the clue buttons sit below or beside the scene.",
+        "Turn your phone sideways to see questions and answers side by side."
+      ],
+      "improvements": [
+        "Larger lettering and stronger contrast make the controls, interviews and casebook easier to read.",
+        "The cast wears everyday period clothes and moves more naturally around the furniture.",
+        "Hobbs can take you back to a word you missed in a film or interview."
+      ],
+      "fixes": [
+        "An interrupted voice line no longer starts again over another speaker.",
+        "Hobbs can correct repeated answers on deduction pages where the order does not matter.",
+        "Reopening a case after the last deduction now lets you finish the ending."
+      ]
+    },
     {
       "date": "2026-12-11",
       "at": "2026-12-11T08:32:47.111Z",
