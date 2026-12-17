@@ -1,7 +1,20 @@
 {
   "app": "Detective Achille",
-  "upTo": "f4ced06ca3ce6a3f1d4c70a244468d9d81ccc7e8",
+  "upTo": "1e3480a2c276b23ffe21b1d35dadfc62bf5737c2",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "at": "2026-12-17T19:05:24.047Z",
+      "commit": "1e3480a2c276b23ffe21b1d35dadfc62bf5737c2",
+      "features": [],
+      "changes": [
+        "Pinching or double-tapping on touch screens no longer zooms the page."
+      ],
+      "improvements": [],
+      "fixes": [
+        "Fixed an issue where using two fingers during play on iPhone or iPad could zoom the whole page."
+      ]
+    },
     {
       "date": "2026-12-12",
       "at": "2026-12-12T09:42:37.000Z",
